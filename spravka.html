@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Diman2013 - главная</title>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      font-family: Tahoma, sans-serif;
+      font-size: 12;
+    }
+  </style>
+</head>
+<body>
+  <h1>СаЙтИк ДиМоЧкИ<img alt="смайл" width="30" src="https://kolobok.us/smiles/standart/dirol.gif"></h1>
+  <table width="100%" border="0" cellspacing="0" cellpadding="5" style="min-height: 100vh;">
+  <tr valign="top">
+    <td width="140" bgcolor="#f4f5f7">
+      <ul>
+        <li><a href="/">Главное</a></li>
+        <li><a href="/spravka.html">Справка</a></li>
+      </ul>
+    </td>
+
+    <td>
+      <h1>МЕДИЦИНСКАЯ СПРАВКА <img alt="смайл" width="65" src="https://kolobok.us/smiles/madhouse/girl_hospital.gif"></h1>
+      <p>Заполните данные затем отправьте на сервер<img src="https://kolobok.us/smiles/madhouse/gamer2.gif"></p>
+      <br>
+      <label for="username">ФИО</label>
+      <input type="text" id="username" name="username" placeholder="Иванов Иван Иванович">
+      <br>
+      <label for="state">Состояние</label>
+      <input type="text" id="state" name="state" placeholder="здоров/с заболеваниями">
+      <br>
+      <button id="send">Отправить на сервер</button>
+      <p id="statusMsg" style="color: green; display: none; margin-top: 8px;">
+      Отправлено на сервер
+      </p>
+    </td>
+  </tr>
+</table>
+<script>
+  const btn = document.getElementById('send');
+  const msg = document.getElementById('statusMsg');
+
+  btn.addEventListener('click', function() {
+    msg.style.display = 'block';
+  });
+</script>
+</body>
+</html>
